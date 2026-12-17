@@ -227,6 +227,8 @@ def draw():
     c.text(cx, 892, "EST 03:00", 5, TEAL)
     star(c, 212, 816, 16, GOLD)
     star(c, 812, 816, 16, GOLD)
+    star(c, 352, 910, 14, GOLD)
+    star(c, 672, 910, 14, GOLD)
     return c
 
 
